@@ -20,3 +20,7 @@ requires scope authorization before editing.
 
 Passing tests or architecture checks creates no additional authority. Preserve
 existing source, data, and unrelated work while reporting a dependency blocker.
+
+## Engineering discipline
+
+Work contract-first and documentation-first within the authorized task and approved scope. Preserve existing public contracts and backward compatibility; propose and obtain the applicable approval for intentional changes. Verify behavior with risk-appropriate, reproducible checks and distinguish implementation, technical acceptance, integration and release. Keep private instructions, credentials and internal engineering records out of public files and Git history.
